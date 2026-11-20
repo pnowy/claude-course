@@ -20,3 +20,28 @@ echo "DATABASE_URL=\"dev.db\"" >> .env.local
 npm install
 git init
 ```
+
+---
+
+# Home Budget: etapy projektu
+
+Każdy folder to stan projektu kursu po lekcji, która go zmieniła.
+Zacznij od folderu, który pasuje do lekcji, od której chcesz zacząć, albo od [`starter`](../starter), jeśli przechodzisz cały kurs.
+
+| Temat lekcji                    | Zacznij od               | Co dodaje folder                                       |
+|---------------------------------|--------------------------|--------------------------------------------------------|
+| CLAUDE.md                       | [`starter`](../starter)  | –                                                      |
+| Opisy commitów, zmiany w kodzie | [`claude-md`](claude-md) | `CLAUDE.md` wygenerowany przez `/init` oraz sekcja Git |
+
+Pliki pochodzą z nagrań, więc części napisane przez Claude (na przykład `CLAUDE.md`) będą się różnić od tego, co dostaniesz we własnej sesji. Traktuj je jako przykładowy stan, a nie wzorzec do porównywania.
+
+Skopiowanie etapu do nowego repozytorium:
+
+```
+git clone --depth 1 https://github.com/pnowy/claude-course.git
+cp -r claude-course/home-budget/claude-md home-budget
+cd home-budget
+echo "DATABASE_URL=\"dev.db\"" >> .env.local
+npm install
+git init
+```
