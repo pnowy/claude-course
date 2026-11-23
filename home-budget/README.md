@@ -15,7 +15,8 @@ Znajdź w tabeli lekcję, od której chcesz zacząć, i skopiuj folder z kolumny
 | Budowanie projektu           | Modyfikacja kodu                            | [`claude-md`](claude-md)                     |
 | Budowanie projektu           | Automatyzacja pracy                         | [`modyfikacja-kodu`](modyfikacja-kodu)       |
 | MCP - Model Context Protocol | MCP - konfiguracja                          | [`automatyzacja-pracy`](automatyzacja-pracy) |
-| Kolejne rozdziały            | lekcje, w których pracujemy na projekcie    | [`mcp-konfiguracja`](mcp-konfiguracja)       |
+| MCP - Model Context Protocol | Użycie MCP w projekcie                      | [`mcp-konfiguracja`](mcp-konfiguracja)       |
+| Kolejne rozdziały            | lekcje, w których pracujemy na projekcie    | [`mcp-uzycie`](mcp-uzycie)                   |
 
 ## Foldery
 
@@ -26,6 +27,7 @@ Znajdź w tabeli lekcję, od której chcesz zacząć, i skopiuj folder z kolumny
 | [`modyfikacja-kodu`](modyfikacja-kodu)       | Modyfikacja kodu                            | dashboard wydatków: tabele kategorii i wydatków, migracja, przykładowe dane, formularz „Add expense”, opis biznesowy w `CLAUDE.md` |
 | [`automatyzacja-pracy`](automatyzacja-pracy) | Automatyzacja pracy                         | skille `/commit` i `/create-pr` w `.claude/skills/`, liczba wydatków w karcie podsumowania                                         |
 | [`mcp-konfiguracja`](mcp-konfiguracja)       | MCP - konfiguracja                          | serwer `context7` w `.mcp.json`, sekcja „MCP servers” w `CLAUDE.md`                                                                |
+| [`mcp-uzycie`](mcp-uzycie)                   | Użycie MCP w projekcie                      | podstrona `/categories` (dodawanie, zmiana nazwy i koloru, usuwanie kategorii bez wydatków), testy walidacji                       |
 
 Pliki pochodzą z nagrań, więc części napisane przez Claude (na przykład `CLAUDE.md`) będą się różnić od tego, co dostaniesz we własnej sesji. Traktuj je jako przykładowy stan, a nie wzorzec do porównywania.
 
@@ -48,6 +50,8 @@ Od etapu `mcp-konfiguracja` serwer bazy `db` jest w zakresie local (poza repozyt
 claude mcp add db -- npx -y @bytebase/dbhub@1.6.0 --dsn "sqlite://$PWD/dev.db"
 ```
 
+W etapie `mcp-uzycie` zgody na narzędzia serwera `db` z nagrania leżą w pliku `.claude/settings.local.json.example`. Prawdziwy plik `.claude/settings.local.json` jest prywatny i nie trafia do repozytorium. Claude Code tworzy go sam, gdy w oknie zgody wybierzesz „Yes, and don't ask again”. Przykład służy tylko do porównania. Jeśli skopiujesz go jako `settings.local.json`, pominiesz pytanie o zgodę na serwer `context7`.
+
 ---
 
 # Home Budget: project stages
@@ -67,7 +71,8 @@ Find the lesson you want to begin with and copy the folder from the "Start here"
 | Building a project            | Code modification                            | [`claude-md`](claude-md)                     |
 | Building a project            | Work automation                              | [`modyfikacja-kodu`](modyfikacja-kodu)       |
 | MCP - Model Context Protocol  | MCP - configuration                          | [`automatyzacja-pracy`](automatyzacja-pracy) |
-| Later chapters                | lessons that work on the project             | [`mcp-konfiguracja`](mcp-konfiguracja)       |
+| MCP - Model Context Protocol  | MCP usage in a project                       | [`mcp-konfiguracja`](mcp-konfiguracja)       |
+| Later chapters                | lessons that work on the project             | [`mcp-uzycie`](mcp-uzycie)                   |
 
 ## Folders
 
@@ -78,6 +83,7 @@ Find the lesson you want to begin with and copy the folder from the "Start here"
 | [`modyfikacja-kodu`](modyfikacja-kodu)       | Code modification                            | expense dashboard: categories and expenses tables, migration, sample data, "Add expense" form, business description in `CLAUDE.md` |
 | [`automatyzacja-pracy`](automatyzacja-pracy) | Work automation                              | `/commit` and `/create-pr` skills in `.claude/skills/`, expense count in the summary card                                          |
 | [`mcp-konfiguracja`](mcp-konfiguracja)       | MCP - configuration                          | `context7` server in `.mcp.json`, "MCP servers" section in `CLAUDE.md`                                                             |
+| [`mcp-uzycie`](mcp-uzycie)                   | MCP usage in a project                       | `/categories` page (add, rename, recolour, delete categories without expenses), validation tests                                   |
 
 The files come from the recordings, so the parts written by Claude (for example `CLAUDE.md`) will differ from what you get in your own session. Treat them as an example state, not as a reference to compare against.
 
@@ -99,3 +105,5 @@ From the `mcp-konfiguracja` stage on, the `db` database server is in local scope
 ```
 claude mcp add db -- npx -y @bytebase/dbhub@1.6.0 --dsn "sqlite://$PWD/dev.db"
 ```
+
+In the `mcp-uzycie` stage, the `db` tool approvals from the recording are in `.claude/settings.local.json.example`. The real `.claude/settings.local.json` is private and stays out of the repository. Claude Code creates it when you choose "Yes, and don't ask again" in the approval prompt. The example is for comparison only. If you copy it to `settings.local.json`, you skip the approval prompt for the `context7` server.
