@@ -17,7 +17,8 @@ Znajdź w tabeli lekcję, od której chcesz zacząć, i skopiuj folder z kolumny
 | MCP - Model Context Protocol | MCP - konfiguracja                          | [`automatyzacja-pracy`](automatyzacja-pracy) |
 | MCP - Model Context Protocol | Użycie MCP w projekcie                      | [`mcp-konfiguracja`](mcp-konfiguracja)       |
 | Skills, agenty i hooki       | Skills - użycie                             | [`mcp-uzycie`](mcp-uzycie)                   |
-| Kolejne rozdziały            | lekcje, w których pracujemy na projekcie    | [`skills-uzycie`](skills-uzycie)             |
+| Skills, agenty i hooki       | Subagenty - użycie                          | [`skills-uzycie`](skills-uzycie)             |
+| Kolejne rozdziały            | lekcje, w których pracujemy na projekcie    | [`subagents-uzycie`](subagents-uzycie)       |
 
 ## Foldery
 
@@ -30,6 +31,7 @@ Znajdź w tabeli lekcję, od której chcesz zacząć, i skopiuj folder z kolumny
 | [`mcp-konfiguracja`](mcp-konfiguracja)       | MCP - konfiguracja                          | serwer `context7` w `.mcp.json`, sekcja „MCP servers” w `CLAUDE.md`                                                                                           |
 | [`mcp-uzycie`](mcp-uzycie)                   | Użycie MCP w projekcie                      | podstrona `/categories` (dodawanie, zmiana nazwy i koloru, usuwanie kategorii bez wydatków), testy walidacji                                                  |
 | [`skills-uzycie`](skills-uzycie)             | Skills - użycie                             | skille `expenses-report` (raport wydatków ze skryptem i szablonem) i `frontend-design` (z `anthropics/skills`) w `.claude/skills/`, nowy wygląd `/categories` |
+| [`subagents-uzycie`](subagents-uzycie)       | Subagenty - użycie                          | agenci `design-reviewer` i `security-reviewer` (z `model: opus` i skillem `owasp-security`) w `.claude/agents/`, skill `owasp-security` w `.claude/skills/`   |
 
 Pliki pochodzą z nagrań, więc części napisane przez Claude (na przykład `CLAUDE.md`) będą się różnić od tego, co dostaniesz we własnej sesji. Traktuj je jako przykładowy stan, a nie wzorzec do porównywania.
 
@@ -75,7 +77,8 @@ Find the lesson you want to begin with and copy the folder from the "Start here"
 | MCP - Model Context Protocol  | MCP - configuration                          | [`automatyzacja-pracy`](automatyzacja-pracy) |
 | MCP - Model Context Protocol  | MCP usage in a project                       | [`mcp-konfiguracja`](mcp-konfiguracja)       |
 | Skills, agents and hooks      | Skills – usage                               | [`mcp-uzycie`](mcp-uzycie)                   |
-| Later chapters                | lessons that work on the project             | [`skills-uzycie`](skills-uzycie)             |
+| Skills, agents and hooks      | Subagents – usage                            | [`skills-uzycie`](skills-uzycie)             |
+| Later chapters                | lessons that work on the project             | [`subagents-uzycie`](subagents-uzycie)       |
 
 ## Folders
 
@@ -88,6 +91,7 @@ Find the lesson you want to begin with and copy the folder from the "Start here"
 | [`mcp-konfiguracja`](mcp-konfiguracja)       | MCP - configuration                          | `context7` server in `.mcp.json`, "MCP servers" section in `CLAUDE.md`                                                                                                     |
 | [`mcp-uzycie`](mcp-uzycie)                   | MCP usage in a project                       | `/categories` page (add, rename, recolour, delete categories without expenses), validation tests                                                                           |
 | [`skills-uzycie`](skills-uzycie)             | Skills – usage                               | `expenses-report` (spending report with a script and a template) and `frontend-design` (from `anthropics/skills`) skills in `.claude/skills/`, restyled `/categories` page |
+| [`subagents-uzycie`](subagents-uzycie)       | Subagents – usage                            | `design-reviewer` and `security-reviewer` agents (with `model: opus` and the `owasp-security` skill) in `.claude/agents/`, `owasp-security` skill in `.claude/skills/`     |
 
 The files come from the recordings, so the parts written by Claude (for example `CLAUDE.md`) will differ from what you get in your own session. Treat them as an example state, not as a reference to compare against.
 
