@@ -21,7 +21,8 @@ Znajdź w tabeli lekcję, od której chcesz zacząć, i skopiuj folder z kolumny
 | Skills, agenty i hooki       | Praca równoległa                            | [`subagents-uzycie`](subagents-uzycie)       |
 | Skills, agenty i hooki       | Hooki                                       | [`subagents-uzycie`](subagents-uzycie)       |
 | Pluginy                      | Instalacja i użycie pluginów                | [`hooks`](hooks)                             |
-| Kolejne rozdziały            | lekcje, w których pracujemy na projekcie    | [`plugins-uzycie`](plugins-uzycie)           |
+| Pozostałe funkcje            | Reguły (Rules)                              | [`plugins-uzycie`](plugins-uzycie)           |
+| Kolejne rozdziały            | lekcje, w których pracujemy na projekcie    | [`rules`](rules)                             |
 
 ## Foldery
 
@@ -37,6 +38,7 @@ Znajdź w tabeli lekcję, od której chcesz zacząć, i skopiuj folder z kolumny
 | [`subagents-uzycie`](subagents-uzycie)       | Subagenty - użycie                          | agenci `design-reviewer` i `security-reviewer` (z `model: opus` i skillem `owasp-security`) w `.claude/agents/`, skill `owasp-security` w `.claude/skills/`                                                |
 | [`hooks`](hooks)                             | Hooki                                       | hooki w `.claude/settings.json`: `PreToolUse` blokuje edycję plików generowanych (`src/routeTree.gen.ts`, migracje w `drizzle/`), `PostToolUse` formatuje edytowany plik Biome; skrypty w `.claude/hooks/` |
 | [`plugins-uzycie`](plugins-uzycie)           | Instalacja i użycie pluginów                | workflow CI w `.github/workflows/ci.yml` (lint Biome, testy, build), plugin `devops-skills@akin-ozer` włączony w `.claude/settings.json`                                                                   |
+| [`rules`](rules)                             | Reguły (Rules)                              | reguły z polem `paths` w `.claude/rules/` (`charts.md`, `i18n.md`) zamiast sekcji o wykresach i tłumaczeniach w `CLAUDE.md`                                                                                |
 
 Pliki pochodzą z nagrań, więc części napisane przez Claude (na przykład `CLAUDE.md`) będą się różnić od tego, co dostaniesz we własnej sesji. Traktuj je jako przykładowy stan, a nie wzorzec do porównywania.
 
@@ -90,7 +92,8 @@ Find the lesson you want to begin with and copy the folder from the "Start here"
 | Skills, agents and hooks      | Working in parallel                          | [`subagents-uzycie`](subagents-uzycie)       |
 | Skills, agents and hooks      | Hooks                                        | [`subagents-uzycie`](subagents-uzycie)       |
 | Plugins                       | Plugins – installation and usage             | [`hooks`](hooks)                             |
-| Later chapters                | lessons that work on the project             | [`plugins-uzycie`](plugins-uzycie)           |
+| Other features                | Rules                                        | [`plugins-uzycie`](plugins-uzycie)           |
+| Later chapters                | lessons that work on the project             | [`rules`](rules)                             |
 
 ## Folders
 
@@ -106,6 +109,7 @@ Find the lesson you want to begin with and copy the folder from the "Start here"
 | [`subagents-uzycie`](subagents-uzycie)       | Subagents – usage                            | `design-reviewer` and `security-reviewer` agents (with `model: opus` and the `owasp-security` skill) in `.claude/agents/`, `owasp-security` skill in `.claude/skills/`                                           |
 | [`hooks`](hooks)                             | Hooks                                        | hooks in `.claude/settings.json`: `PreToolUse` blocks edits to generated files (`src/routeTree.gen.ts`, migrations in `drizzle/`), `PostToolUse` formats the edited file with Biome; scripts in `.claude/hooks/` |
 | [`plugins-uzycie`](plugins-uzycie)           | Plugins – installation and usage             | CI workflow in `.github/workflows/ci.yml` (Biome lint, tests, build), `devops-skills@akin-ozer` plugin enabled in `.claude/settings.json`                                                                        |
+| [`rules`](rules)                             | Rules                                        | rules with a `paths` field in `.claude/rules/` (`charts.md`, `i18n.md`) instead of the chart and translation sections in `CLAUDE.md`                                                                             |
 
 The files come from the recordings, so the parts written by Claude (for example `CLAUDE.md`) will differ from what you get in your own session. Treat them as an example state, not as a reference to compare against.
 

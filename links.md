@@ -50,6 +50,7 @@
 ## CLAUDE.md and memory
 
 - [Documentation: CLAUDE.md and memory](https://code.claude.com/docs/en/memory)
+- [Documentation: Organize rules with .claude/rules/](https://code.claude.com/docs/en/memory#organize-rules-with-claude/rules/) - topic rules, path-specific rules with `paths`, user-level rules and symlinks
 
 ## Sessions
 
