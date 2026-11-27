@@ -1,6 +1,6 @@
 # budget-spent
 
-Mod z lekcji o modach. Dodaje polecenie `/spent`, które pokazuje sumę wydatków z bieżącego miesiąca z bazy `dev.db` projektu budżetu domowego, bez tury Claude. Kod napisał Claude ze skillem `plugin-authoring` (Claude Code 2.1.322).
+Mod z lekcji o modach. Dodaje polecenie `/spent`, które pokazuje sumę wydatków z bieżącego miesiąca z bazy `dev.db` projektu budżetu domowego, bez udziału modelu. Kod napisał Claude ze skillem `plugin-authoring` (Claude Code 2.1.322).
 
 Uruchomienie na jedną sesję:
 
