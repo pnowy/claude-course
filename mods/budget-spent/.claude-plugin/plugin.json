@@ -1,0 +1,13 @@
+{
+  "name": "budget-spent",
+  "version": "0.1.0",
+  "description": "/spent shows this month's total spending from the home-budget dev.db, without a Claude turn",
+  "userConfig": {
+    "dbPath": {
+      "type": "string",
+      "title": "Database path",
+      "description": "Absolute path to the home-budget SQLite database",
+      "default": "/home/ubuntu/code/home-budget/dev.db"
+    }
+  }
+}
