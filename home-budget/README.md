@@ -20,7 +20,8 @@ Znajdź w tabeli lekcję, od której chcesz zacząć, i skopiuj folder z kolumny
 | Skills, agenty i hooki       | Subagenty - użycie                          | [`skills-uzycie`](skills-uzycie)             |
 | Skills, agenty i hooki       | Praca równoległa                            | [`subagents-uzycie`](subagents-uzycie)       |
 | Skills, agenty i hooki       | Hooki                                       | [`subagents-uzycie`](subagents-uzycie)       |
-| Kolejne rozdziały            | lekcje, w których pracujemy na projekcie    | [`hooks`](hooks)                             |
+| Pluginy                      | Instalacja i użycie pluginów                | [`hooks`](hooks)                             |
+| Kolejne rozdziały            | lekcje, w których pracujemy na projekcie    | [`plugins-uzycie`](plugins-uzycie)           |
 
 ## Foldery
 
@@ -35,6 +36,7 @@ Znajdź w tabeli lekcję, od której chcesz zacząć, i skopiuj folder z kolumny
 | [`skills-uzycie`](skills-uzycie)             | Skills - użycie                             | skille `expenses-report` (raport wydatków ze skryptem i szablonem) i `frontend-design` (z `anthropics/skills`) w `.claude/skills/`, nowy wygląd `/categories`                                              |
 | [`subagents-uzycie`](subagents-uzycie)       | Subagenty - użycie                          | agenci `design-reviewer` i `security-reviewer` (z `model: opus` i skillem `owasp-security`) w `.claude/agents/`, skill `owasp-security` w `.claude/skills/`                                                |
 | [`hooks`](hooks)                             | Hooki                                       | hooki w `.claude/settings.json`: `PreToolUse` blokuje edycję plików generowanych (`src/routeTree.gen.ts`, migracje w `drizzle/`), `PostToolUse` formatuje edytowany plik Biome; skrypty w `.claude/hooks/` |
+| [`plugins-uzycie`](plugins-uzycie)           | Instalacja i użycie pluginów                | workflow CI w `.github/workflows/ci.yml` (lint Biome, testy, build), plugin `devops-skills@akin-ozer` włączony w `.claude/settings.json`                                                                   |
 
 Pliki pochodzą z nagrań, więc części napisane przez Claude (na przykład `CLAUDE.md`) będą się różnić od tego, co dostaniesz we własnej sesji. Traktuj je jako przykładowy stan, a nie wzorzec do porównywania.
 
@@ -61,6 +63,8 @@ Od etapu `mcp-uzycie` zgody na narzędzia serwera `db` z nagrania leżą w pliku
 
 Od etapu `hooks` skrypty hooków wymagają narzędzia `jq` (na macOS `brew install jq`). Po skopiowaniu etapu sprawdź, że są wykonywalne: `chmod +x .claude/hooks/*.sh`.
 
+Od etapu `plugins-uzycie` projekt włącza plugin `devops-skills`. Plugin trzeba zainstalować u siebie: `claude plugin marketplace add akin-ozer/cc-devops-skills`, a potem `claude plugin install devops-skills@akin-ozer --scope project`.
+
 ---
 
 # Home Budget: project stages
@@ -85,7 +89,8 @@ Find the lesson you want to begin with and copy the folder from the "Start here"
 | Skills, agents and hooks      | Subagents – usage                            | [`skills-uzycie`](skills-uzycie)             |
 | Skills, agents and hooks      | Working in parallel                          | [`subagents-uzycie`](subagents-uzycie)       |
 | Skills, agents and hooks      | Hooks                                        | [`subagents-uzycie`](subagents-uzycie)       |
-| Later chapters                | lessons that work on the project             | [`hooks`](hooks)                             |
+| Plugins                       | Plugins – installation and usage             | [`hooks`](hooks)                             |
+| Later chapters                | lessons that work on the project             | [`plugins-uzycie`](plugins-uzycie)           |
 
 ## Folders
 
@@ -100,6 +105,7 @@ Find the lesson you want to begin with and copy the folder from the "Start here"
 | [`skills-uzycie`](skills-uzycie)             | Skills – usage                               | `expenses-report` (spending report with a script and a template) and `frontend-design` (from `anthropics/skills`) skills in `.claude/skills/`, restyled `/categories` page                                       |
 | [`subagents-uzycie`](subagents-uzycie)       | Subagents – usage                            | `design-reviewer` and `security-reviewer` agents (with `model: opus` and the `owasp-security` skill) in `.claude/agents/`, `owasp-security` skill in `.claude/skills/`                                           |
 | [`hooks`](hooks)                             | Hooks                                        | hooks in `.claude/settings.json`: `PreToolUse` blocks edits to generated files (`src/routeTree.gen.ts`, migrations in `drizzle/`), `PostToolUse` formats the edited file with Biome; scripts in `.claude/hooks/` |
+| [`plugins-uzycie`](plugins-uzycie)           | Plugins – installation and usage             | CI workflow in `.github/workflows/ci.yml` (Biome lint, tests, build), `devops-skills@akin-ozer` plugin enabled in `.claude/settings.json`                                                                        |
 
 The files come from the recordings, so the parts written by Claude (for example `CLAUDE.md`) will differ from what you get in your own session. Treat them as an example state, not as a reference to compare against.
 
@@ -125,3 +131,5 @@ claude mcp add db -- npx -y @bytebase/dbhub@1.6.0 --dsn "sqlite://$PWD/dev.db"
 From the `mcp-uzycie` stage on, the `db` tool approvals from the recording are in `.claude/settings.local.json.example`. The real `.claude/settings.local.json` is private and stays out of the repository. Claude Code creates it when you choose "Yes, and don't ask again" in the approval prompt. The example is for comparison only. If you copy it to `settings.local.json`, you skip the approval prompt for the `context7` server.
 
 From the `hooks` stage on, the hook scripts need `jq` (on macOS `brew install jq`). After copying the stage, make sure they are executable: `chmod +x .claude/hooks/*.sh`.
+
+From the `plugins-uzycie` stage on, the project enables the `devops-skills` plugin. Install the plugin on your machine: `claude plugin marketplace add akin-ozer/cc-devops-skills`, then `claude plugin install devops-skills@akin-ozer --scope project`.
