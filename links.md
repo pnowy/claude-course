@@ -99,6 +99,13 @@
 ## Plugins and marketplace
 
 - [Browse plugins](https://claude.com/marketplace/plugins) - browse plugins
-- [Plugins documentation](https://code.claude.com/docs/en/plugins/install) - plugins documentation
+- [Plugins overview](https://code.claude.com/docs/en/plugins/overview) - what a plugin and a marketplace are
+- [Plugin components](https://code.claude.com/docs/en/plugins/components) - everything a plugin can add
+- [Install and manage plugins](https://code.claude.com/docs/en/plugins/install) - scopes, marketplaces, updates
+- [Plugin cost and usage](https://code.claude.com/docs/en/plugins/measure) - context cost, plugins not used recently
+- [Plugin security](https://code.claude.com/docs/en/plugins/security) - what a plugin can do, marketplace tiers
+- [Mods overview](https://code.claude.com/docs/en/plugins/mods/overview) - what a mod can do, built-in mods, trust, turning mods off
+- [Create a mod](https://code.claude.com/docs/en/plugins/mods/create) - ask Claude for a mod or write one yourself
+- [Sample mods](https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods) - blast-radius, token-weather, replay-theater
 - [DevOps Skills](https://github.com/akin-ozer/cc-devops-skills/tree/main) - devops skills used in project
 - [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) - example external plugin marketplace
