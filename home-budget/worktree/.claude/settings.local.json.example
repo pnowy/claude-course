@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__db__search_objects",
+      "mcp__db__execute_sql"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "context7"
+  ],
+  "worktree": {
+    "baseRef": "head"
+  }
+}

@@ -59,6 +59,7 @@
 - [Fork session](https://code.claude.com/docs/en/how-claude-code-works#resume-or-fork-sessions)
 - [Side questions with /btw](https://code.claude.com/docs/en/interactive-mode#side-questions-with-%2Fbtw) - quick questions outside the conversation history
 - [Documentation: Analyze your usage patterns](https://code.claude.com/docs/en/costs#analyze-your-usage-patterns) - `/insights` report on how you work with Claude Code
+- [Documentation: Worktrees](https://code.claude.com/docs/en/worktrees) - `claude --worktree`, base branch, cleanup, isolation and subagents in worktrees
 
 ## Commands, Skills, Subagents and Agent Teams
 
