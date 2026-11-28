@@ -114,3 +114,9 @@
 - [Sample mods](https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods) - blast-radius, token-weather, replay-theater
 - [DevOps Skills](https://github.com/akin-ozer/cc-devops-skills/tree/main) - devops skills used in project
 - [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) - example external plugin marketplace
+
+## Summary
+
+- [Documentation: Features overview](https://code.claude.com/docs/en/features-overview) - how CLAUDE.md, skills, subagents, MCP, hooks and plugins fit together
+- [Documentation: Explore the .claude directory](https://code.claude.com/docs/en/claude-directory) - project and home files Claude Code reads, and which ones to commit
+- [Documentation: Context window](https://code.claude.com/docs/en/context-window) - what loads at startup, on demand and after compaction
