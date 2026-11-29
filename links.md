@@ -3,8 +3,8 @@
 ## GitHub Projects Used in the Course
 
 - [Course information](https://github.com/pnowy/claude-course)
-- [Starter project](https://github.com/pnowy/claude-course-tanstack-starter)
-- [Home Budget project](https://github.com/pnowy/claude-course-home-budget)
+- [Starter project](https://github.com/pnowy/claude-course/tree/main/starter)
+- [Home Budget project, stage after each lesson](https://github.com/pnowy/claude-course/tree/main/home-budget)
 
 ## Subscription and Access
 
