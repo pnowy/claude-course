@@ -2,7 +2,7 @@
 
 # [Claude Code w pigułce — dla programistów i nie tylko (PL)](https://www.udemy.com/course/claude-code-w-pigulce-dla-programistow-i-nie-tylko/?referralCode=61BDE20E46F94B0387A9)
 
-> Wersja 2026
+> Wersja 2027
 
 Hej,
 
@@ -31,7 +31,7 @@ Zobacz też moje inne kursy:
 
 # [Claude Code in a nutshell - for programmers and beyond (EN)](https://www.udemy.com/course/claude-code-in-a-nutshell-for-programmers-and-beyond/?referralCode=9697CDDD6A3C3CB14B38)
 
-> Version 2026
+> Version 2027
 
 Hey,
 
